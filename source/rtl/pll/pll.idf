@@ -5,7 +5,7 @@
         <id>021001</id>
         <display_name>PLL</display_name>
         <name>Logos PLL</name>
-        <version>1.5</version>
+        <version>1.6</version>
         <instance>pll</instance>
         <family>Logos</family>
         <device>PGL50H</device>

@@ -5596,48 +5596,48 @@
         </row>
         <row>
             <data>Use of CLMA</data>
-            <data>1013</data>
+            <data>992</data>
             <data>6450</data>
             <data>16</data>
             <row>
                 <data>  FF</data>
-                <data>3151</data>
+                <data>3125</data>
                 <data>38700</data>
                 <data>9</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>3069</data>
+                <data>3031</data>
                 <data>25800</data>
                 <data>12</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>1424</data>
+                <data>1454</data>
                 <data>25800</data>
                 <data>6</data>
             </row>
         </row>
         <row>
             <data>Use of CLMS</data>
-            <data>678</data>
+            <data>691</data>
             <data>4250</data>
-            <data>16</data>
+            <data>17</data>
             <row>
                 <data>  FF</data>
-                <data>2013</data>
+                <data>2040</data>
                 <data>25500</data>
                 <data>8</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>2105</data>
+                <data>2159</data>
                 <data>17000</data>
                 <data>13</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>953</data>
+                <data>930</data>
                 <data>17000</data>
                 <data>6</data>
             </row>
@@ -5680,7 +5680,7 @@
         </row>
         <row>
             <data>Use of HARD0N1</data>
-            <data>422</data>
+            <data>421</data>
             <data>6672</data>
             <data>7</data>
         </row>
@@ -5902,7 +5902,7 @@
         <row>
             <data>hdmi_ddr_ov5640_top</data>
             <data>5162</data>
-            <data>5164</data>
+            <data>5165</data>
             <data>72</data>
             <data>0</data>
             <data>18.5</data>
@@ -6196,7 +6196,7 @@
                 </row>
                 <row>
                     <data>wr_buf</data>
-                    <data>82</data>
+                    <data>83</data>
                     <data>371</data>
                     <data>0</data>
                     <data>0</data>
@@ -6277,7 +6277,7 @@
                 </row>
                 <row>
                     <data>wr_rd_ctrl_top</data>
-                    <data>147</data>
+                    <data>146</data>
                     <data>164</data>
                     <data>0</data>
                     <data>0</data>
@@ -6330,7 +6330,7 @@
                     </row>
                     <row>
                         <data>wr_cmd_trans</data>
-                        <data>137</data>
+                        <data>136</data>
                         <data>102</data>
                         <data>0</data>
                         <data>0</data>
@@ -6439,7 +6439,7 @@
                 </row>
                 <row>
                     <data>ms7200_ctl</data>
-                    <data>2</data>
+                    <data>3</data>
                     <data>1</data>
                     <data>0</data>
                     <data>0</data>
@@ -6466,7 +6466,7 @@
                 </row>
                 <row>
                     <data>ms7210_ctl</data>
-                    <data>89</data>
+                    <data>88</data>
                     <data>62</data>
                     <data>0</data>
                     <data>0</data>
@@ -6549,7 +6549,7 @@
             <row>
                 <data>u_DDR3_50H</data>
                 <data>4386</data>
-                <data>4036</data>
+                <data>4037</data>
                 <data>72</data>
                 <data>0</data>
                 <data>0</data>
@@ -6601,8 +6601,8 @@
                 </row>
                 <row>
                     <data>u_ddrphy_top</data>
-                    <data>2713</data>
-                    <data>2397</data>
+                    <data>2714</data>
+                    <data>2398</data>
                     <data>0</data>
                     <data>0</data>
                     <data>0</data>
@@ -6627,7 +6627,7 @@
                     <data>0</data>
                     <row>
                         <data>ddrphy_calib_top</data>
-                        <data>326</data>
+                        <data>325</data>
                         <data>236</data>
                         <data>0</data>
                         <data>0</data>
@@ -6680,7 +6680,7 @@
                         </row>
                         <row>
                             <data>ddrphy_init</data>
-                            <data>136</data>
+                            <data>135</data>
                             <data>92</data>
                             <data>0</data>
                             <data>0</data>
@@ -6870,7 +6870,7 @@
                     </row>
                     <row>
                         <data>ddrphy_info</data>
-                        <data>97</data>
+                        <data>98</data>
                         <data>60</data>
                         <data>0</data>
                         <data>0</data>
@@ -7031,7 +7031,7 @@
                         <data>0</data>
                         <row>
                             <data>i_dqs_group[0].u_ddrphy_data_slice</data>
-                            <data>476</data>
+                            <data>474</data>
                             <data>308</data>
                             <data>0</data>
                             <data>0</data>
@@ -7138,7 +7138,7 @@
                             </row>
                             <row>
                                 <data>data_slice_wrlvl</data>
-                                <data>111</data>
+                                <data>109</data>
                                 <data>76</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7299,223 +7299,7 @@
                                 <data>0</data>
                                 <row>
                                     <data>dqs_gate_coarse_cal</data>
-                                    <data>34</data>
-                                    <data>26</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                </row>
-                                <row>
-                                    <data>gatecal</data>
-                                    <data>50</data>
                                     <data>35</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                </row>
-                            </row>
-                            <row>
-                                <data>data_slice_wrlvl</data>
-                                <data>104</data>
-                                <data>68</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                            <row>
-                                <data>dqs_rddata_align</data>
-                                <data>44</data>
-                                <data>74</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                            <row>
-                                <data>dqsi_rdel_cal</data>
-                                <data>167</data>
-                                <data>81</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                            <row>
-                                <data>wdata_path_adj</data>
-                                <data>5</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                        </row>
-                        <row>
-                            <data>i_dqs_group[2].u_ddrphy_data_slice</data>
-                            <data>336</data>
-                            <data>262</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>1</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>11</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <row>
-                                <data>data_slice_dqs_gate_cal</data>
-                                <data>83</data>
-                                <data>61</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <row>
-                                    <data>dqs_gate_coarse_cal</data>
-                                    <data>34</data>
                                     <data>26</data>
                                     <data>0</data>
                                     <data>0</data>
@@ -7624,7 +7408,223 @@
                             </row>
                             <row>
                                 <data>dqsi_rdel_cal</data>
-                                <data>101</data>
+                                <data>168</data>
+                                <data>81</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                            <row>
+                                <data>wdata_path_adj</data>
+                                <data>5</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                        </row>
+                        <row>
+                            <data>i_dqs_group[2].u_ddrphy_data_slice</data>
+                            <data>333</data>
+                            <data>262</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>1</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>11</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <row>
+                                <data>data_slice_dqs_gate_cal</data>
+                                <data>82</data>
+                                <data>61</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <row>
+                                    <data>dqs_gate_coarse_cal</data>
+                                    <data>34</data>
+                                    <data>26</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                </row>
+                                <row>
+                                    <data>gatecal</data>
+                                    <data>48</data>
+                                    <data>35</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                </row>
+                            </row>
+                            <row>
+                                <data>data_slice_wrlvl</data>
+                                <data>102</data>
+                                <data>68</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                            <row>
+                                <data>dqs_rddata_align</data>
+                                <data>44</data>
+                                <data>74</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                            <row>
+                                <data>dqsi_rdel_cal</data>
+                                <data>100</data>
                                 <data>59</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7679,7 +7679,7 @@
                         </row>
                         <row>
                             <data>i_dqs_group[3].u_ddrphy_data_slice</data>
-                            <data>384</data>
+                            <data>387</data>
                             <data>284</data>
                             <data>0</data>
                             <data>0</data>
@@ -7705,7 +7705,7 @@
                             <data>0</data>
                             <row>
                                 <data>data_slice_dqs_gate_cal</data>
-                                <data>81</data>
+                                <data>82</data>
                                 <data>61</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7758,7 +7758,7 @@
                                 </row>
                                 <row>
                                     <data>gatecal</data>
-                                    <data>47</data>
+                                    <data>48</data>
                                     <data>35</data>
                                     <data>0</data>
                                     <data>0</data>
@@ -7786,7 +7786,7 @@
                             </row>
                             <row>
                                 <data>data_slice_wrlvl</data>
-                                <data>103</data>
+                                <data>105</data>
                                 <data>68</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7977,8 +7977,8 @@
                     </row>
                     <row>
                         <data>ddrphy_training_ctrl</data>
-                        <data>4</data>
-                        <data>7</data>
+                        <data>5</data>
+                        <data>8</data>
                         <data>0</data>
                         <data>0</data>
                         <data>0</data>
@@ -8005,7 +8005,7 @@
                 </row>
                 <row>
                     <data>u_ipsxb_ddrc_top</data>
-                    <data>1672</data>
+                    <data>1671</data>
                     <data>1637</data>
                     <data>72</data>
                     <data>0</data>
@@ -8193,7 +8193,7 @@
                     </row>
                     <row>
                         <data>mcdq_dcp_top</data>
-                        <data>814</data>
+                        <data>813</data>
                         <data>577</data>
                         <data>70</data>
                         <data>0</data>
@@ -8219,7 +8219,7 @@
                         <data>0</data>
                         <row>
                             <data>mcdq_dcp_back_ctrl</data>
-                            <data>540</data>
+                            <data>539</data>
                             <data>388</data>
                             <data>0</data>
                             <data>0</data>
@@ -9244,7 +9244,7 @@
                             </row>
                             <row>
                                 <data>timing_act_pass</data>
-                                <data>27</data>
+                                <data>26</data>
                                 <data>8</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9271,7 +9271,7 @@
                             </row>
                             <row>
                                 <data>timing_prea_pass</data>
-                                <data>16</data>
+                                <data>15</data>
                                 <data>12</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9325,7 +9325,7 @@
                             </row>
                             <row>
                                 <data>timing_wr_pass</data>
-                                <data>9</data>
+                                <data>10</data>
                                 <data>5</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -10015,10 +10015,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:34s</data>
-            <data>0h:0m:41s</data>
-            <data>0h:0m:41s</data>
-            <data>1,268</data>
+            <data>0h:0m:42s</data>
+            <data>0h:0m:50s</data>
+            <data>0h:0m:50s</data>
+            <data>1,273</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>31</data>
@@ -10027,64 +10027,64 @@
     <table id="pnr_messages" title="Place &amp; Route Messages" column_number="1">
         <column_headers/>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 4)] | Port cmos1_sda has been placed at location Y13, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 4)] | Port cmos1_sda has been placed at location Y13, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 17)] | Port mem_dq[9] has been placed at location M2, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 17)] | Port mem_dq[9] has been placed at location M2, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 19)] | Port mem_dq[11] has been placed at location M1, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 19)] | Port mem_dq[11] has been placed at location M1, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 22)] | Port mem_dq[14] has been placed at location P3, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 22)] | Port mem_dq[14] has been placed at location P3, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 50)] | Port b_out[2] has been placed at location T21, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 50)] | Port b_out[2] has been placed at location T21, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 52)] | Port b_out[4] has been placed at location R20, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 52)] | Port b_out[4] has been placed at location R20, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 53)] | Port b_out[5] has been placed at location R22, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 53)] | Port b_out[5] has been placed at location R22, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 62)] | Port g_out[0] has been placed at location M21, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 62)] | Port g_out[0] has been placed at location M21, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 67)] | Port g_out[5] has been placed at location L19, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 67)] | Port g_out[5] has been placed at location L19, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 68)] | Port g_out[6] has been placed at location K20, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 68)] | Port g_out[6] has been placed at location K20, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 69)] | Port g_out[7] has been placed at location L17, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 69)] | Port g_out[7] has been placed at location L17, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 105)] | Port pix_clk has been placed at location M22, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 105)] | Port pix_clk has been placed at location M22, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 106)] | Port r_out[0] has been placed at location K17, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 106)] | Port r_out[0] has been placed at location K17, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 111)] | Port r_out[5] has been placed at location H21, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 111)] | Port r_out[5] has been placed at location H21, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 112)] | Port r_out[6] has been placed at location H22, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 112)] | Port r_out[6] has been placed at location H22, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 113)] | Port r_out[7] has been placed at location H19, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 113)] | Port r_out[7] has been placed at location H19, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 123)] | Port cmos1_data[7] has been placed at location AB13, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 123)] | Port cmos1_data[7] has been placed at location AB13, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 135)] | Port cmos2_href has been placed at location AB5, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 135)] | Port cmos2_href has been placed at location AB5, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 137)] | Port cmos2_vsync has been placed at location Y5, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 137)] | Port cmos2_vsync has been placed at location Y5, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/device_map/hdmi_ddr_ov5640_top.pcf(line number: 139)] | Port sys_key has been placed at location K18, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/device_map/hdmi_ddr_ov5640_top.pcf(line number: 139)] | Port sys_key has been placed at location K18, whose type is share pin.</data>
         </row>
         <row>
             <data message="4">Column Clock Check open.</data>
@@ -10096,22 +10096,22 @@
             <data message="4">Process macros using &quot;Greedy&quot;.</data>
         </row>
         <row>
-            <data message="4">Design net nt_cmos2_pclk is routed by general path.</data>
-        </row>
-        <row>
-            <data message="6">Route-2036: The clock path from cmos2_pclk_ibuf/opit_1:OUT to clkbufg_5/gopclkbufg:CLK is routed by SRB.</data>
-        </row>
-        <row>
             <data message="4">Design net coms1_reg_config/clock_20k is routed by general path.</data>
         </row>
         <row>
             <data message="6">Route-2036: The clock path from coms1_reg_config/clock_20k/opit_0_inv_L5Q:Q to coms1_reg_config/config_step_reg[2]/opit_0_inv:CLK is routed by SRB.</data>
         </row>
         <row>
+            <data message="4">Design net nt_cmos2_pclk is routed by general path.</data>
+        </row>
+        <row>
+            <data message="6">Route-2036: The clock path from cmos2_pclk_ibuf/opit_1:OUT to clkbufg_5/gopclkbufg:CLK is routed by SRB.</data>
+        </row>
+        <row>
             <data message="4">Design net pclk_in_test is routed by general path.</data>
         </row>
         <row>
-            <data message="6">Route-2036: The clock path from N53/gateop:Z to fram_buf/wr_buf/genblk1.wr_data_1d[14]/opit_0_L5Q:CLK is routed by SRB.</data>
+            <data message="6">Route-2036: The clock path from N53/gateop:Z to fram_buf/wr_buf/ddr_rstn_2d/opit_0:CLK is routed by SRB.</data>
         </row>
         <row>
             <data message="4">Design net nt_sys_clk is routed by general path.</data>
@@ -10403,7 +10403,7 @@
                     <data>clkbufg_0/gopclkbufg</data>
                     <data>USCM_84_114</data>
                     <data>ntclkbufg_0</data>
-                    <data>4425</data>
+                    <data>4429</data>
                     <data>0</data>
                     <data>u_DDR3_50H/I_GTP_CLKDIV/gopclkdiv</data>
                     <data>CLKDIV</data>
@@ -10541,10 +10541,10 @@
                     <data>u_DDR3_50H/u_ipsxb_ddrphy_pll_0/u_pll_e3/goppll</data>
                     <data>PLL_158_199</data>
                     <data>CLKIN2</data>
-                    <data>ntR1371</data>
+                    <data>ntR1321</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_236</data>
+                    <data>GND_319</data>
                     <data>Z</data>
                     <data>HARD0N1_156_197</data>
                 </row>
@@ -10574,10 +10574,10 @@
                     <data>u_DDR3_50H/u_ipsxb_ddrphy_pll_1/u_pll_e3/goppll</data>
                     <data>PLL_158_179</data>
                     <data>CLKIN2</data>
-                    <data>ntR1375</data>
+                    <data>ntR1325</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_388</data>
+                    <data>GND_384</data>
                     <data>Z</data>
                     <data>HARD0N1_156_181</data>
                 </row>
@@ -10607,10 +10607,10 @@
                     <data>u_pll/u_pll_e3/goppll</data>
                     <data>PLL_158_55</data>
                     <data>CLKIN2</data>
-                    <data>ntR1379</data>
+                    <data>ntR1329</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_389</data>
+                    <data>GND_385</data>
                     <data>Z</data>
                     <data>HARD0N1_156_57</data>
                 </row>
@@ -10619,7 +10619,7 @@
                     <data>PLL_158_199</data>
                     <data>CLKOUT0_WL</data>
                     <data>clkout0_wl_0</data>
-                    <data>4426</data>
+                    <data>4430</data>
                     <data>0</data>
                     <data> ... </data>
                     <data> ... </data>

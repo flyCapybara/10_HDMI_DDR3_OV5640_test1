@@ -5,7 +5,7 @@
         <id>022003</id>
         <display_name>DDR3 Interface</display_name>
         <name>Logos HMIC_S</name>
-        <version>1.4</version>
+        <version>1.5</version>
         <instance>DDR3_50H</instance>
         <family>Logos</family>
         <device>PGL50H</device>

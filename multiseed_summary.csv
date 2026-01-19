@@ -3,20 +3,20 @@ project name,HDMI_DDR3_OV5640_test.pds
 
 Single Seed:
 Seed,State,Convergence,Setup(Slow),Setup(Fast),Hold(Slow),Hold(Fast),Recovery(Slow),Recovery(Fast),Removal(Slow),Removal(Fast),PBM-GP,PBM-PreGP,PBM-PostGP,LP,Total Placement Cpu Time,Detailed routing,Total Routing Cpu Time,Wire Length After Post-GP,Wire Length After LP,Wire Length After DP,Routing Arc Length,Worst Slack After GP Timing,Worst Slack After LP Timing,Worst Slack Before RP,Worst Slack Before DP,Worst Slack After DP,Worst Slack After Placement,Worst Slack After TA By Preroute,TNS After DP,TNS Before Route,Setup(Slow) Total Failing TNS,Setup(Slow) Total Failing Endpoints,Hold(Slow) Total Failing THS,Hold(Slow) Total Failing Endpoints,Power
-single,OK,OK,1.276,1.834,0.207,0.109,4.775,6.135,0.432,0.275,NA,NA,NA,0.38,9.36,5.52,11.84,NA,NA,NA,85628,NA,NA,1374,NA,NA,1374,NA,NA,0,0.000,0,0.000,0,1.111
+single,OK,OK,1.582,1.834,0.145,0.069,4.797,6.191,0.454,0.300,NA,NA,NA,0.66,10.72,6.78,18.52,NA,NA,NA,87220,NA,NA,1691,NA,NA,1691,NA,NA,0,0.000,0,0.000,0,1.115
 Pass Rate/Convergence Rate,100.00%,100.00%
 
 Synthesize:
 control_set,217
 Synthesize Performance Summary:
 slack category,Synthesize Setup WNS,Synthesize Setup TNS,Synthesize Recovery WNS,Synthesize Recovery TNS
-slack value,1.088,0.000,6.050,0.000
-Synthesize Process Cpu Time,0h:0m:23s
+slack value,1.088,0.000,6.048,0.000
+Synthesize Process Cpu Time,0h:0m:25s
 
 Device Map:
 Device Map Resource Usage Summary:
 Logic Utilization,LUT,FF,DRM,APM,Distributed RAM,HSSTHP,USCM,HCKB,RCKB
-Used,5162,5164,18.5,0,72,NA,10,NA,0
+Used,5162,5165,18.5,0,72,NA,10,NA,0
 Available,42800,64200,134,84,17000,NA,30,NA,24
 Utilization(%),13%,9%,14%,0%,1%,NA,34%,NA,0%
 Device Map Process Cpu Time,0h:0m:4s

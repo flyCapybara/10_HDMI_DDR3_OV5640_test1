@@ -106,7 +106,7 @@ module wr_rd_ctrl_top # (
                     
         .wr_cmd_en        (  wr_cmd_en        ),//input                            wr_cmd_en,
         .wr_cmd_addr      (  wr_cmd_addr      ),//input  [CTRL_ADDR_WIDTH-1:0]     wr_cmd_addr,
-        .wr_cmd_len       (  wr_cmd_len       ),//input  [31£º0]                   wr_cmd_len,
+        .wr_cmd_len       (  wr_cmd_len       ),//input  [31ï¿½ï¿½0]                   wr_cmd_len,
         .wr_cmd_ready     (  wr_cmd_ready     ),//output reg                       wr_cmd_ready,
         .wr_cmd_done      (  wr_cmd_done      ),//output reg                       wr_cmd_done,
         .wr_bac           (  wr_bac           ),//input                            wr_bac,                                
@@ -124,7 +124,7 @@ module wr_rd_ctrl_top # (
                                               
         .rd_cmd_en        (  rd_cmd_en        ),//input                            rd_cmd_en,
         .rd_cmd_addr      (  rd_cmd_addr      ),//input  [CTRL_ADDR_WIDTH-1:0]     rd_cmd_addr,
-        .rd_cmd_len       (  rd_cmd_len       ),//input  [31£º0]                   rd_cmd_len,
+        .rd_cmd_len       (  rd_cmd_len       ),//input  [31ï¿½ï¿½0]                   rd_cmd_len,
         .rd_cmd_ready     (  rd_cmd_ready     ),//output reg                       rd_cmd_ready,
         .rd_cmd_done      (  rd_cmd_done      ),//output reg                       rd_cmd_done,
         .read_en          (  read_en          ),//input                            read_en,

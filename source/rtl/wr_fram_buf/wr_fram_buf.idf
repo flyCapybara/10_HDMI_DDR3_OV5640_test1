@@ -5,7 +5,7 @@
         <id>02100202</id>
         <display_name>DRM Based Simple Dual Port RAM</display_name>
         <name>Logos DRM Based Simple Dual Port RAM</name>
-        <version>1.6</version>
+        <version>1.7</version>
         <instance>wr_fram_buf</instance>
         <family>Logos</family>
         <device>PGL50H</device>

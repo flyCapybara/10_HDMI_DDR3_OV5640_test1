@@ -13,7 +13,7 @@
         <row>
             <data>0h:0m:2s</data>
             <data>0h:0m:2s</data>
-            <data>0h:0m:3s</data>
+            <data>0h:0m:4s</data>
             <data>258</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
@@ -23,70 +23,70 @@
     <table id="synthesize_messages" title="Synthesize Messages" column_number="1">
         <column_headers/>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 17)] | Port b_out[5] has been placed at location R22, whose type is share pin.</data>
+            <data message="7">Flow-0109: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 965)] missing close-brace.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 24)] | Port b_out[4] has been placed at location R20, whose type is share pin.</data>
+            <data message="6">Stop reading the tcl file.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 38)] | Port b_out[2] has been placed at location T21, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 17)] | Port b_out[5] has been placed at location R22, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 59)] | Port g_out[7] has been placed at location L17, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 24)] | Port b_out[4] has been placed at location R20, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 66)] | Port g_out[6] has been placed at location K20, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 38)] | Port b_out[2] has been placed at location T21, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 73)] | Port g_out[5] has been placed at location L19, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 59)] | Port g_out[7] has been placed at location L17, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 108)] | Port g_out[0] has been placed at location M21, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 66)] | Port g_out[6] has been placed at location K20, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 115)] | Port r_out[7] has been placed at location H19, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 73)] | Port g_out[5] has been placed at location L19, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 122)] | Port r_out[6] has been placed at location H22, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 108)] | Port g_out[0] has been placed at location M21, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 129)] | Port r_out[5] has been placed at location H21, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 115)] | Port r_out[7] has been placed at location H19, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 164)] | Port r_out[0] has been placed at location K17, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 122)] | Port r_out[6] has been placed at location H22, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 199)] | Port pix_clk has been placed at location M22, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 129)] | Port r_out[5] has been placed at location H21, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 471)] | Port mem_dq[14] has been placed at location P3, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 164)] | Port r_out[0] has been placed at location K17, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 492)] | Port mem_dq[11] has been placed at location M1, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 199)] | Port pix_clk has been placed at location M22, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 506)] | Port mem_dq[9] has been placed at location M2, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 471)] | Port mem_dq[14] has been placed at location P3, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 756)] | Port cmos1_data[7] has been placed at location AB13, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 492)] | Port mem_dq[11] has been placed at location M1, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 843)] | Port cmos1_sda has been placed at location Y13, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 506)] | Port mem_dq[9] has been placed at location M2, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 893)] | Port cmos2_href has been placed at location AB5, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 756)] | Port cmos1_data[7] has been placed at location AB13, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 903)] | Port cmos2_vsync has been placed at location Y5, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 843)] | Port cmos1_sda has been placed at location Y13, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2005: Port p:sys_key lack of direction, the direction in design file is INPUT.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 893)] | Port cmos2_href has been placed at location AB5, whose type is share pin.</data>
         </row>
         <row>
-            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test/hdmi_ddr_ov5640_top.fdc(line number: 977)] | Port sys_key has been placed at location K18, whose type is share pin.</data>
+            <data message="6">ConstraintEditor-2002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/hdmi_ddr_ov5640_top.fdc(line number: 903)] | Port cmos2_vsync has been placed at location Y5, whose type is share pin.</data>
         </row>
         <row>
-            <data message="7">ConstraintEditor-0040: p:sys_key lack attribute PAP_IO_VCCIO, IO constraints should contains both LOC and VCCIO and IOSTANDARD.</data>
+            <data message="5">ConstraintEditor-4019: Port 'sys_key' unspecified I/O constraint.</data>
         </row>
     </table>
     <general_container id="synthesize_settings">

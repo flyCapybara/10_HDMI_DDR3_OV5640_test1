@@ -430,8 +430,9 @@ assign i_rgb565     = (video_sel == 1'b0) ? cmos1_data_formatted : cmos2_data_fo
              .update_com_val_err_flag   (                   ),// output [3:0]
              .rd_fake_stop              (1'b0               ) // input
        );
-
-//心跳信号
+//----------------------------------------------------------------------
+// 修复点 1：补全心跳信号逻辑
+//----------------------------------------------------------------------
      always@(posedge core_clk) begin
         if (!ddr_init_done)
             cnt <= 27'd0;
@@ -441,13 +442,78 @@ assign i_rgb565     = (video_sel == 1'b0) ? cmos1_data_formatted : cmos2_data_fo
             cnt <= cnt + 27'd1;
      end
 
-     always @(posedge core_clk)
-        begin
+     always @(posedge core_clk) begin
         if (!ddr_init_done)
             heart_beat_led <= 1'd1;
         else if ( cnt >= TH_1S )
-            heart_beat_led <= ~heart_beat_led;
+            heart_beat_led <= ~heart_beat_led; // 补上了这行翻转逻辑
+     end
+
+//----------------------------------------------------------------------
+// 修复点 2：颜色追踪模块的正确例化
+//----------------------------------------------------------------------
+wire [10:0] center_x_L, center_x_R;
+wire        det_L, det_R;
+reg  [10:0] disparity;
+reg  [15:0] distance_color;
+
+// 左摄像头追踪
+color_centroid_tracker u_track_L (
+    .clk           (sys_clk),          
+    .rst_n         (rstn_out),         // 修改：使用内部产生的复位信号 rstn_out
+    .vsync         (cmos1_vsync_d0),   // 修改：使用同步后的 CMOS1 场同步
+    .href          (cmos1_href_d0),    // 修改：使用同步后的 CMOS1 行有效
+    .pixel_data    (cmos1_d_16bit),    // 修改：必须连接 16位 数据！不是 cmos1_data
+    
+    // 阈值设置
+    .r_min         (5'd20), 
+    .g_max         (6'd10), 
+    .b_max         (5'd10), 
+    
+    .obj_center_x  (center_x_L), 
+    .obj_detected  (det_L)
+);
+
+// 右摄像头追踪
+color_centroid_tracker u_track_R (
+    .clk           (sys_clk), 
+    .rst_n         (rstn_out),         // 修改：同上
+    .vsync         (cmos2_vsync_d0),   // 修改：使用 CMOS2 信号
+    .href          (cmos2_href_d0),    // 修改：使用 CMOS2 信号
+    .pixel_data    (cmos2_d_16bit),    // 修改：连接 16位 数据
+    
+    // 阈值设置
+    .r_min         (5'd20), 
+    .g_max         (6'd10), 
+    .b_max         (5'd10), 
+    
+    .obj_center_x  (center_x_R), 
+    .obj_detected  (det_R)
+);
+
+//----------------------------------------------------------------------
+// 深度计算逻辑
+//----------------------------------------------------------------------
+// 注意：使用 cmos1_vsync_d0 作为触发信号，确保每帧计算一次
+always @(posedge cmos1_vsync_d0) begin
+    if (det_L && det_R) begin
+        // 视差 = 左 - 右 (正常情况下左眼的物体位置比右眼靠右)
+        if (center_x_L > center_x_R)
+            disparity <= center_x_L - center_x_R;
+        else
+            disparity <= 0; // 异常或反向
+    end else begin
+        disparity <= 0;
     end
-                 
-/////////////////////////////////////////////////////////////////////////////////////
+end
+
+// 颜色映射 (这里仅生成颜色，还需您决定如何输出到屏幕)
+// 目前代码只是计算了 distance_color，还没有把这个颜色送给 HDMI 输出
+// 如果要显示这个颜色，需要修改上面的 i_rgb565 选择逻辑
+always @(posedge sys_clk) begin
+    if (disparity > 100)      distance_color <= 16'hF800; // 红 (近)
+    else if (disparity > 50)  distance_color <= 16'h07E0; // 绿 (中)
+    else                      distance_color <= 16'h001F; // 蓝 (远)
+end
+
 endmodule
