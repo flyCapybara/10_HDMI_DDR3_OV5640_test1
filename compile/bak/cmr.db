@@ -101,10 +101,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:9s</data>
-            <data>0h:0m:9s</data>
+            <data>0h:0m:10s</data>
+            <data>0h:0m:10s</data>
             <data>0h:0m:15s</data>
-            <data>238</data>
+            <data>239</data>
             <data>WINDOWS 7 x86_64</data>
             <data>AMD Ryzen 7 5800H with Radeon Graphics</data>
             <data>15</data>

@@ -973,3 +973,7 @@ set_clock_groups -name cmos2_pclk -asynchronous -group [get_clocks {cmos2_pclk}]
 set_clock_groups -name cmos2_pclk_16bit -asynchronous -group [get_clocks {cmos2_pclk_16bit}]
 set_clock_groups -name ddrphy_clkin -asynchronous -group [get_clocks {ddrphy_clkin}]
 set_clock_groups -name pix_clk -asynchronous -group [get_clocks {pix_clk}]
+
+define_attribute {p:sys_key} {PAP_IO_LOC} {K18}
+define_attribute {p:sys_key} {PAP_IO_VCCIO} {3.3}
+define_attribute {p:sys_key} {PAP_IO_STANDARD} {LVCMOS33}
