@@ -159,3 +159,5 @@ report_timing
 report_power 
 gen_netlist 
 gen_bit_stream -master_configuration_clock_frequency {40M} 
+add_design "C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/source/color_centroid_tracker.v"
+remove_design -verilog "C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/source/color_centroid_tracker.v"

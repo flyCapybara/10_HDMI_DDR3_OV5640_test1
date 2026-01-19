@@ -491,29 +491,74 @@ color_centroid_tracker u_track_R (
     .obj_detected  (det_R)
 );
 
-//----------------------------------------------------------------------
-// 深度计算逻辑
-//----------------------------------------------------------------------
-// 注意：使用 cmos1_vsync_d0 作为触发信号，确保每帧计算一次
+// ==========================================================
+// 进阶：物理深度计算逻辑 (Z = K / d)
+// ==========================================================
+
+// 1. 定义变量
+reg  [10:0]  disparity1;       // 视差 (像素差)
+wire [31:0]  real_depth_mm;   // 算出来的真实深度 (毫米)
+reg          depth_div_start; // 开始计算深度的信号
+wire         depth_div_done;  // 深度计算完成标志
+
+// 定义测距常数 K = B * f
+// 假设基线6cm，焦距约700像素，结果单位mm，K取 15540
+// 您可以根据实测结果调整这个值：值越大，算出的距离越远
+parameter DEPTH_CONST = 32'd15540; 
+
+// 2. 例化除法器 (用于计算 Z = K / d)
+// 注意：被除数是常数，除数是视差
+div_unsigned u_depth_calculator (
+    .clk      (sys_clk),
+    .rst_n    (rstn_out),
+    .start    (depth_div_start),
+    .dividend (DEPTH_CONST),     // 被除数：常数 K
+    .divisor  ({9'd0, disparity1}), // 除数：视差 d (补齐位数)
+    .quotient (real_depth_mm),   // 结果：深度 Z
+    .done     (depth_div_done)
+);
+
+// 3. 计算控制逻辑
 always @(posedge cmos1_vsync_d0) begin
+    // 第一步：先算视差 d = XL - XR
     if (det_L && det_R) begin
-        // 视差 = 左 - 右 (正常情况下左眼的物体位置比右眼靠右)
         if (center_x_L > center_x_R)
-            disparity <= center_x_L - center_x_R;
+            disparity1 <= center_x_L - center_x_R;
         else
-            disparity <= 0; // 异常或反向
+            disparity1 <= 11'd1; // 防止除以0，给个最小值
     end else begin
-        disparity <= 0;
+        disparity1 <= 11'd0;     // 未检测到物体
     end
 end
 
-// 颜色映射 (这里仅生成颜色，还需您决定如何输出到屏幕)
-// 目前代码只是计算了 distance_color，还没有把这个颜色送给 HDMI 输出
-// 如果要显示这个颜色，需要修改上面的 i_rgb565 选择逻辑
+// 第二步：触发除法 (在计算完视差后)
+// 我们利用 sys_clk 来检测视差变化并启动除法
+reg [10:0] disparity_d;
 always @(posedge sys_clk) begin
-    if (disparity > 100)      distance_color <= 16'hF800; // 红 (近)
-    else if (disparity > 50)  distance_color <= 16'h07E0; // 绿 (中)
-    else                      distance_color <= 16'h001F; // 蓝 (远)
+    disparity_d <= disparity1;
+    depth_div_start <= 0; // 默认拉低
+
+    // 当视差发生变化，且不为0时，启动除法计算深度
+    if (disparity1 != disparity_d && disparity1 > 0) begin
+        depth_div_start <= 1;
+    end
+end
+
+// 4. 使用真实的深度值来驱动颜色 (颜色映射 2.0)
+// 现在的阈值是真实的毫米数了！
+always @(posedge sys_clk) begin
+    if (disparity1 == 0) begin
+        distance_color <= 16'h0000; 
+    end 
+    else if (depth_div_done) begin
+        // 根据新的光学参数调整阈值
+        if (real_depth_mm < 32'd300)       // < 30cm (近) -> 红
+            distance_color <= 16'hF800;    
+        else if (real_depth_mm < 32'd800)  // < 80cm (中) -> 绿
+            distance_color <= 16'h07E0;    
+        else                               // > 80cm (远) -> 蓝
+            distance_color <= 16'h001F;    
+    end
 end
 
 endmodule

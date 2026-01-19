@@ -1,107 +1,153 @@
 // ============================================================
-// ÎÄ¼şÃû: color_centroid_tracker.v
-// ¹¦ÄÜ: ÑÕÉ«ÖÊĞÄ×·×ÙÄ£¿é
+// æ–‡ä»¶å: color_centroid_tracker.v
+// åŠŸèƒ½: é€šç”¨é¢œè‰²è´¨å¿ƒè¿½è¸ªæ¨¡å— (è®¡ç®— X å’Œ Y åæ ‡)
+// é€‚ç”¨: çº¢è‰²ã€è“è‰²ã€ç»¿è‰²ç­‰ä»»æ„é¢œè‰²ç‰©ä½“è¿½è¸ª
 // ============================================================
 module color_centroid_tracker (
-    input             clk,          // ÏñËØÊ±ÖÓ
-    input             rst_n,
-    input             vsync,        // ³¡Í¬²½
-    input             href,         // ĞĞÓĞĞ§
-    input [15:0]      pixel_data,   // RGB565 Êı¾İ
+    input             clk,          // åƒç´ æ—¶é’Ÿ (pix_clk)
+    input             rst_n,        // ç³»ç»Ÿå¤ä½
+    input             vsync,        // åœºåŒæ­¥ä¿¡å·
+    input             href,         // è¡Œæœ‰æ•ˆä¿¡å·
+    input [15:0]      pixel_data,   // RGB565 æ•°æ®è¾“å…¥
     
-    // ÑÕÉ«ãĞÖµÉèÖÃ
-    input [4:0]       r_min,        // ºìÉ«·ÖÁ¿ÏÂÏŞ
-    input [5:0]       g_max,        // ÂÌÉ«·ÖÁ¿ÉÏÏŞ
-    input [4:0]       b_max,        // À¶É«·ÖÁ¿ÉÏÏŞ
+    // --- é€šç”¨é¢œè‰²é˜ˆå€¼è®¾ç½® (é€šè¿‡é¡¶å±‚å®ä¾‹åŒ–æ—¶æŒ‡å®š) ---
+    input [4:0]       r_min, input [4:0] r_max, // çº¢è‰²èŒƒå›´
+    input [5:0]       g_min, input [5:0] g_max, // ç»¿è‰²èŒƒå›´
+    input [4:0]       b_min, input [4:0] b_max, // è“è‰²èŒƒå›´
     
-    output reg [10:0] obj_center_x, // ¼ÆËã³öµÄÎïÌå X ÖĞĞÄ×ø±ê
-    output reg        obj_detected  // µ±Ç°Ö¡ÊÇ·ñ¼ì²âµ½ÎïÌå
+    // --- è¾“å‡ºç»“æœ ---
+    output reg [10:0] obj_center_x, // è´¨å¿ƒ X åæ ‡
+    output reg [10:0] obj_center_y, // è´¨å¿ƒ Y åæ ‡
+    output reg        obj_detected  // æ˜¯å¦æ£€æµ‹åˆ°ç‰©ä½“
 );
 
-    // RGB565 ·Ö½â
+    // ============================================================
+    // 1. åƒç´ è§£åŒ…ä¸äºŒå€¼åŒ–
+    // ============================================================
     wire [4:0] r = pixel_data[15:11];
     wire [5:0] g = pixel_data[10:5];
     wire [4:0] b = pixel_data[4:0];
 
-    // 1. ÑÕÉ«¶şÖµ»¯
+    // åˆ¤æ–­å½“å‰åƒç´ æ˜¯å¦åœ¨è®¾å®šçš„é¢œè‰²èŒƒå›´å†…
     wire is_target_color;
-    assign is_target_color = (r >= r_min) && (g <= g_max) && (b <= b_max);
+    assign is_target_color = (r >= r_min && r <= r_max) &&
+                             (g >= g_min && g <= g_max) &&
+                             (b >= b_min && b <= b_max);
 
-    // 2. ×ø±ê¼ÆÊıÆ÷
-    reg [10:0] h_cnt;
+    // ============================================================
+    // 2. åæ ‡è®¡æ•°å™¨ (ç”Ÿæˆå½“å‰çš„ x, y)
+    // ============================================================
+    reg [10:0] h_cnt; // è¡Œå†…åƒç´ è®¡æ•° (X)
+    reg [10:0] v_cnt; // è¡Œæ•°è®¡æ•° (Y)
+    reg        href_d;
+
+    // X åæ ‡è®¡æ•°
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) h_cnt <= 0;
         else if (href) h_cnt <= h_cnt + 1;
         else h_cnt <= 0;
     end
 
-    // ============================================
-    // ¶¨ÒåÁ¬½Ó³ı·¨Æ÷µÄĞÅºÅ
-    // ============================================
-    reg         div_start;      // ¿ØÖÆĞÅºÅ
-    wire        div_done;       // Íê³ÉĞÅºÅ
-    wire [31:0] div_res;        // ½á¹ûĞÅºÅ
-    
-    // ÀÛ¼ÓÆ÷ºÍ¼ÆÊıÆ÷
-    reg [31:0]  sum_x;          
-    reg [19:0]  cnt_pixels;     
+    // Y åæ ‡è®¡æ•°
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            v_cnt <= 0;
+            href_d <= 0;
+        end else begin
+            href_d <= href;
+            if (vsync) begin
+                v_cnt <= 0; // åœºåŒæ­¥æ¸…é›¶
+            end else if (href_d && !href) begin 
+                v_cnt <= v_cnt + 1; // è¡Œç»“æŸ(ä¸‹é™æ²¿)æ—¶ï¼Œè¡Œå·åŠ 1
+            end
+        end
+    end
 
-    // ============================================
-    // Àı»¯³ı·¨Æ÷
-    // ============================================
-    div_unsigned u_divider (
+    // ============================================================
+    // 3. ç´¯åŠ å™¨ (Sum)
+    // ============================================================
+    reg [31:0] sum_x;
+    reg [31:0] sum_y;
+    reg [19:0] cnt_pixels; // æœ‰æ•ˆç‚¹æ•°
+
+    // ============================================================
+    // 4. é™¤æ³•å™¨ä¾‹åŒ– (å¹¶è¡Œè®¡ç®— X å’Œ Y)
+    // ============================================================
+    reg         div_start;
+    wire        div_done_x, div_done_y;
+    wire [31:0] res_x, res_y;
+
+    // ä¾‹åŒ–é™¤æ³•å™¨è®¡ç®— X è´¨å¿ƒ: sum_x / cnt_pixels
+    div_unsigned u_div_x (
         .clk      (clk),
         .rst_n    (rst_n),
         .start    (div_start),
         .dividend (sum_x),
         .divisor  (cnt_pixels),
-        .quotient (div_res),
-        .done     (div_done)
+        .quotient (res_x),
+        .done     (div_done_x)
     );
 
-    // ============================================
-    // Ö÷Âß¼­¿ØÖÆ
-    // ============================================
+    // ä¾‹åŒ–é™¤æ³•å™¨è®¡ç®— Y è´¨å¿ƒ: sum_y / cnt_pixels
+    div_unsigned u_div_y (
+        .clk      (clk),
+        .rst_n    (rst_n),
+        .start    (div_start),
+        .dividend (sum_y),
+        .divisor  (cnt_pixels),
+        .quotient (res_y),
+        .done     (div_done_y)
+    );
+
+    // ============================================================
+    // 5. ä¸»æ§åˆ¶é€»è¾‘
+    // ============================================================
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            // ¸´Î»ËùÓĞ¼Ä´æÆ÷
             sum_x        <= 0;
+            sum_y        <= 0;
             cnt_pixels   <= 0;
             obj_center_x <= 0;
+            obj_center_y <= 0;
             obj_detected <= 0;
             div_start    <= 0;
         end else begin
-            
-            // Ä¬ÈÏ°ÑÆô¶¯°´Å¥ËÉ¿ª (²úÉúÂö³åµÄ¹Ø¼ü)
-            div_start <= 0; 
+            // è„‰å†²ä¿¡å·ï¼Œé»˜è®¤æ‹‰ä½
+            div_start <= 0;
 
-            // --- Ö¡½áÊø (VSYNC) Ê±½øĞĞ¼ÆËã ---
+            // --- Case 1: å¸§ç»“æŸ (VSYNC)ï¼Œå¼€å§‹ç»“ç®— ---
             if (vsync) begin
-                // A. Èç¹ûµãÊı¹»¶à£¬ÇÒ»¹Ã»¿ªÊ¼Ëã£¬¾ÍÆô¶¯³ı·¨
-                if (cnt_pixels > 20 && div_start == 0 && div_done == 0) begin
-                    div_start <= 1; // ²úÉúÒ»¸ö¸ßµçÆ½Âö³å
+                // A. è§¦å‘è®¡ç®—
+                // å¦‚æœç‚¹æ•°è¶³å¤Ÿå¤š(>20)ï¼Œä¸”è¿˜æ²¡å¼€å§‹ç®—ï¼Œä¸”é™¤æ³•å™¨ç©ºé—²ï¼Œåˆ™å¯åŠ¨
+                if (cnt_pixels > 20 && div_start == 0 && !div_done_x) begin
+                    div_start <= 1; 
                 end
-                // Èç¹ûµãÊıÌ«ÉÙ£¨Ôëµã£©£¬ÊÓÎªÎ´¼ì²âµ½
+                // å¦‚æœç‚¹æ•°å¤ªå°‘ï¼Œè§†ä¸ºå™ªç‚¹
                 else if (cnt_pixels <= 20) begin
                     obj_detected <= 0;
-                    obj_center_x <= 0;
+                    // å¯é€‰ï¼šobj_center_x <= 0; é˜²æ­¢ä¹±é£
                 end
                 
-                // B. µÈ´ı³ı·¨Íê³É
-                if (div_done) begin
-                    obj_center_x <= div_res[10:0]; // ¶ÁÈ¡½á¹û
+                // B. è·å–ç»“æœ
+                // å¿…é¡»ç­‰å¾… X å’Œ Y éƒ½è®¡ç®—å®Œæˆ
+                if (div_done_x && div_done_y) begin
+                    obj_center_x <= res_x[10:0];
+                    obj_center_y <= res_y[10:0];
                     obj_detected <= 1;
                     
-                    // ËãÍêºó£¬Çå¿ÕÀÛ¼ÓÆ÷£¬×¼±¸ÏÂÒ»Ö¡
+                    // æ¸…ç©ºç´¯åŠ å™¨ï¼Œä¸ºä¸‹ä¸€å¸§åšå‡†å¤‡
                     sum_x <= 0;
+                    sum_y <= 0;
                     cnt_pixels <= 0;
                 end
             end 
-            // --- É¨ÃèÖĞ (HREF) ½øĞĞÀÛ¼Ó ---
+            // --- Case 2: æ‰«æä¸­ (HREF)ï¼Œè¿›è¡Œç´¯åŠ  ---
             else if (href && is_target_color) begin
-                sum_x <= sum_x + h_cnt;
-                cnt_pixels <= cnt_pixels + 1;
+                sum_x <= sum_x + h_cnt;     // ç´¯åŠ  X åæ ‡
+                sum_y <= sum_y + v_cnt;     // ç´¯åŠ  Y åæ ‡
+                cnt_pixels <= cnt_pixels + 1; // ç´¯åŠ ç‚¹æ•°
             end
         end
     end
+
 endmodule
