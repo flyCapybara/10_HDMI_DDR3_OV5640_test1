@@ -74,11 +74,19 @@
             <data>Verilog</data>
         </row>
         <row>
-            <data>C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v</data>
+            <data>C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v</data>
             <data>Verilog</data>
         </row>
         <row>
-            <data>C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v</data>
+            <data>C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/key_debounce.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/depth_calculate_simple.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v</data>
             <data>Verilog</data>
         </row>
         <row>
@@ -112,7 +120,7 @@
             <data>0h:0m:7s</data>
             <data>0h:0m:7s</data>
             <data>0h:0m:14s</data>
-            <data>209</data>
+            <data>210</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>31</data>
@@ -140,6 +148,15 @@
         </row>
         <row>
             <data message="5">Verilog-2006: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 88)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 580)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 581)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 582)] Ansi_parameter force parameter in body to localparam</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/cmos_8_16bit.v</data>
@@ -247,16 +264,28 @@
             <data message="4">Verilog-0002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/wr_rd_ctrl_top.v(line number: 22)] Analyzing module wr_rd_ctrl_top (library work)</data>
         </row>
         <row>
-            <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 5)] Analyzing module color_centroid_tracker (library work)</data>
-        </row>
-        <row>
             <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v</data>
         </row>
         <row>
             <data message="4">Verilog-0002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v(line number: 5)] Analyzing module div_unsigned (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/key_debounce.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/key_debounce.v(line number: 2)] Analyzing module key_debounce (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/depth_calculate_simple.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/depth_calculate_simple.v(line number: 1)] Analyzing module depth_calculate_simple (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 6)] Analyzing module color_centroid_tracker (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/pll/pll.v</data>
@@ -989,7 +1018,10 @@
     MEM_DQ_WIDTH = 32'b00000000000000000000000000100000
     MEM_DQS_WIDTH = 32'b00000000000000000000000000000100
     CTRL_ADDR_WIDTH = 32'b00000000000000000000000000011100
-    TH_1S = 27'b001111101111000101001000000</data>
+    TH_1S = 27'b001111101111000101001000000
+    BOX_W = 12'b000001100100
+    BOX_H = 12'b000001100100
+    BAR_H = 12'b000000001010</data>
         </row>
         <row>
             <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 147)] Elaborating instance u_pll</data>
@@ -1176,7 +1208,13 @@
             <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/cmos_8_16bit.v(line number: 24)] Elaborating module cmos_8_16bit</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 299)] Elaborating instance fram_buf</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 281)] Elaborating instance u_key2</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/key_debounce.v(line number: 2)] Elaborating module key_debounce</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 315)] Elaborating instance fram_buf</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/fram_buf.v(line number: 22)] Elaborating module fram_buf</data>
@@ -2134,7 +2172,7 @@
     MEM_DQ_WIDTH = 32'b00000000000000000000000000100000</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 352)] Elaborating instance sync_vg</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 360)] Elaborating instance sync_vg</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/sync_vg.v(line number: 35)] Elaborating module sync_vg</data>
@@ -2156,7 +2194,7 @@
     HV_OFFSET = 12'b000000000000</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 362)] Elaborating instance u_DDR3_50H</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 370)] Elaborating instance u_DDR3_50H</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/DDR3_50H/DDR3_50H.v(line number: 9)] Elaborating module DDR3_50H</data>
@@ -4086,28 +4124,65 @@
             <data message="5">Verilog-2024: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/DDR3_50H/DDR3_50H.v(line number: 9)] Give an initial value for the no drive output pin apb_int in graph of sdm module DDR3_50H</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 461)] Elaborating instance u_track_L</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 474)] Elaborating instance u_track_red_L</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 5)] Elaborating module color_centroid_tracker</data>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 6)] Elaborating module color_centroid_tracker</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 52)] Elaborating instance u_divider</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 81)] Elaborating instance u_div_x</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v(line number: 5)] Elaborating module div_unsigned</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 478)] Elaborating instance u_track_R</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 92)] Elaborating instance u_div_y</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 5)] Elaborating module color_centroid_tracker</data>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v(line number: 5)] Elaborating module div_unsigned</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 436)] Removed register node cnt[26] that is stuck at constant 0.</data>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 480)] Elaborating instance u_track_red_R</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 436)] Removed register node cnt[25] that is stuck at constant 0.</data>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 6)] Elaborating module color_centroid_tracker</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 488)] Elaborating instance u_track_blue_L</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 6)] Elaborating module color_centroid_tracker</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 494)] Elaborating instance u_track_blue_R</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/10_HDMI_DDR3_OV5640_test1/source/source/color_centroid_tracker.v(line number: 6)] Elaborating module color_centroid_tracker</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 557)] Elaborating instance u_depth_calc_final</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/depth_calculate_simple.v(line number: 1)] Elaborating module depth_calculate_simple</data>
+        </row>
+        <row>
+            <data message="4">Module instance {hdmi_ddr_ov5640_top/u_depth_calc_final} parameter value:
+    DEPTH_CONST = 32'b00000000000000000111100101011111</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/depth_calculate_simple.v(line number: 33)] Elaborating instance u_depth_div</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/div_unsigned.v(line number: 5)] Elaborating module div_unsigned</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2036: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 281)] Net sys_key_mode connected to input port of module instance hdmi_ddr_ov5640_top.u_key2 has no driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 444)] Removed register node cnt[26] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/hdmi_ddr_ov5640_top.v(line number: 444)] Removed register node cnt[25] that is stuck at constant 0.</data>
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/reg_config.v(line number: 51)] Removed register node coms1_reg_config/clock_20k_cnt[15] that is stuck at constant 0.</data>
@@ -4138,6 +4213,9 @@
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/reg_config.v(line number: 51)] Removed register node coms2_reg_config/clock_20k_cnt[11] that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Sdm-2014: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/source/depth_calculate_simple.v(line number: 8)] Feedback mux created for signal 'dist_bar_len'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/wenjian/pangu_prj/new/10_HDMI_DDR3_OV5640_test1/source/rtl/DDR3_50H/rtl/mcdq_ctrl/ipsxb_mcdq_dcp_buf_v1_2.vp(line number: 372)] Removed register node u_DDR3_50H/u_ipsxb_ddrc_top/mcdq_dcp_top/mcdq_dcp_buf/cnt[6] that is stuck at constant 0.</data>
@@ -4180,6 +4258,9 @@
         </row>
         <row>
             <data message="4">FSM config_step_fsm[1:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM depth_color_fsm[15:0] inferred.</data>
         </row>
         <row>
             <data message="4">FSM state_fsm[6:0] inferred.</data>
@@ -4290,6 +4371,18 @@
             <data message="5">Loop was found during constant probe.</data>
         </row>
         <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
             <data message="4">Constant propagation done on N248_1 (bmsWIDEMUX).</data>
         </row>
         <row>
@@ -4297,6 +4390,24 @@
         </row>
         <row>
             <data message="4">Constant propagation done on N1111 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N150 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
         </row>
         <row>
             <data message="5">Loop was found during constant probe.</data>
@@ -4387,18 +4498,6 @@
         </row>
         <row>
             <data message="4">Constant propagation done on N106 (bmsWIDEMUX).</data>
-        </row>
-        <row>
-            <data message="4">Constant propagation done on N98 (bmsWIDEMUX).</data>
-        </row>
-        <row>
-            <data message="5">Loop was found during constant probe.</data>
-        </row>
-        <row>
-            <data message="5">Loop was found during constant probe.</data>
-        </row>
-        <row>
-            <data message="5">Loop was found during constant probe.</data>
         </row>
         <row>
             <data message="5">Loop was found during constant probe.</data>

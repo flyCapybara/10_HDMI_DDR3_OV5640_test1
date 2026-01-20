@@ -5596,50 +5596,50 @@
         </row>
         <row>
             <data>Use of CLMA</data>
-            <data>992</data>
+            <data>1290</data>
             <data>6450</data>
-            <data>16</data>
+            <data>20</data>
             <row>
                 <data>  FF</data>
-                <data>3125</data>
+                <data>3947</data>
                 <data>38700</data>
-                <data>9</data>
+                <data>11</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>3031</data>
+                <data>3963</data>
                 <data>25800</data>
-                <data>12</data>
+                <data>16</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>1454</data>
+                <data>1673</data>
                 <data>25800</data>
-                <data>6</data>
+                <data>7</data>
             </row>
         </row>
         <row>
             <data>Use of CLMS</data>
-            <data>691</data>
+            <data>859</data>
             <data>4250</data>
-            <data>17</data>
+            <data>21</data>
             <row>
                 <data>  FF</data>
-                <data>2040</data>
+                <data>2424</data>
                 <data>25500</data>
-                <data>8</data>
+                <data>10</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>2159</data>
+                <data>2643</data>
                 <data>17000</data>
-                <data>13</data>
+                <data>16</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>930</data>
+                <data>1152</data>
                 <data>17000</data>
-                <data>6</data>
+                <data>7</data>
             </row>
             <row>
                 <data>  Distributed RAM</data>
@@ -5680,9 +5680,9 @@
         </row>
         <row>
             <data>Use of HARD0N1</data>
-            <data>421</data>
+            <data>501</data>
             <data>6672</data>
-            <data>7</data>
+            <data>8</data>
         </row>
         <row>
             <data>Use of HSST</data>
@@ -5806,14 +5806,14 @@
         </row>
         <row>
             <data>Use of RCKB</data>
-            <data>0</data>
+            <data>1</data>
             <data>24</data>
-            <data>0</data>
+            <data>5</data>
             <row>
                 <data> RCKB dataused</data>
-                <data>0</data>
+                <data>1</data>
                 <data>24</data>
-                <data>0</data>
+                <data>5</data>
             </row>
         </row>
         <row>
@@ -5901,8 +5901,8 @@
         </column_headers>
         <row>
             <data>hdmi_ddr_ov5640_top</data>
-            <data>5162</data>
-            <data>5165</data>
+            <data>6592</data>
+            <data>6371</data>
             <data>72</data>
             <data>0</data>
             <data>18.5</data>
@@ -5919,7 +5919,7 @@
             <data>0</data>
             <data>0</data>
             <data>3</data>
-            <data>0</data>
+            <data>1</data>
             <data>0</data>
             <data>0</data>
             <data>0</data>
@@ -6386,7 +6386,7 @@
             </row>
             <row>
                 <data>ms72xx_ctl</data>
-                <data>169</data>
+                <data>167</data>
                 <data>127</data>
                 <data>0</data>
                 <data>0</data>
@@ -6439,7 +6439,7 @@
                 </row>
                 <row>
                     <data>ms7200_ctl</data>
-                    <data>3</data>
+                    <data>2</data>
                     <data>1</data>
                     <data>0</data>
                     <data>0</data>
@@ -6548,8 +6548,8 @@
             </row>
             <row>
                 <data>u_DDR3_50H</data>
-                <data>4386</data>
-                <data>4037</data>
+                <data>4384</data>
+                <data>4036</data>
                 <data>72</data>
                 <data>0</data>
                 <data>0</data>
@@ -6601,8 +6601,8 @@
                 </row>
                 <row>
                     <data>u_ddrphy_top</data>
-                    <data>2714</data>
-                    <data>2398</data>
+                    <data>2711</data>
+                    <data>2397</data>
                     <data>0</data>
                     <data>0</data>
                     <data>0</data>
@@ -6680,7 +6680,7 @@
                         </row>
                         <row>
                             <data>ddrphy_init</data>
-                            <data>135</data>
+                            <data>136</data>
                             <data>92</data>
                             <data>0</data>
                             <data>0</data>
@@ -6761,7 +6761,7 @@
                         </row>
                         <row>
                             <data>rdcal</data>
-                            <data>109</data>
+                            <data>108</data>
                             <data>74</data>
                             <data>0</data>
                             <data>0</data>
@@ -6870,7 +6870,7 @@
                     </row>
                     <row>
                         <data>ddrphy_info</data>
-                        <data>98</data>
+                        <data>99</data>
                         <data>60</data>
                         <data>0</data>
                         <data>0</data>
@@ -7005,7 +7005,7 @@
                     </row>
                     <row>
                         <data>ddrphy_slice_top</data>
-                        <data>1633</data>
+                        <data>1630</data>
                         <data>1415</data>
                         <data>0</data>
                         <data>0</data>
@@ -7031,7 +7031,7 @@
                         <data>0</data>
                         <row>
                             <data>i_dqs_group[0].u_ddrphy_data_slice</data>
-                            <data>474</data>
+                            <data>481</data>
                             <data>308</data>
                             <data>0</data>
                             <data>0</data>
@@ -7083,7 +7083,7 @@
                                 <data>0</data>
                                 <row>
                                     <data>dqs_gate_coarse_cal</data>
-                                    <data>97</data>
+                                    <data>98</data>
                                     <data>34</data>
                                     <data>0</data>
                                     <data>0</data>
@@ -7110,7 +7110,7 @@
                                 </row>
                                 <row>
                                     <data>gatecal</data>
-                                    <data>47</data>
+                                    <data>46</data>
                                     <data>35</data>
                                     <data>0</data>
                                     <data>0</data>
@@ -7192,7 +7192,7 @@
                             </row>
                             <row>
                                 <data>dqsi_rdel_cal</data>
-                                <data>168</data>
+                                <data>175</data>
                                 <data>84</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7247,7 +7247,7 @@
                         </row>
                         <row>
                             <data>i_dqs_group[1].u_ddrphy_data_slice</data>
-                            <data>404</data>
+                            <data>395</data>
                             <data>284</data>
                             <data>0</data>
                             <data>0</data>
@@ -7273,7 +7273,7 @@
                             <data>0</data>
                             <row>
                                 <data>data_slice_dqs_gate_cal</data>
-                                <data>84</data>
+                                <data>82</data>
                                 <data>61</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7299,7 +7299,223 @@
                                 <data>0</data>
                                 <row>
                                     <data>dqs_gate_coarse_cal</data>
+                                    <data>34</data>
+                                    <data>26</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                </row>
+                                <row>
+                                    <data>gatecal</data>
+                                    <data>48</data>
                                     <data>35</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                    <data>0</data>
+                                </row>
+                            </row>
+                            <row>
+                                <data>data_slice_wrlvl</data>
+                                <data>106</data>
+                                <data>68</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                            <row>
+                                <data>dqs_rddata_align</data>
+                                <data>44</data>
+                                <data>74</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                            <row>
+                                <data>dqsi_rdel_cal</data>
+                                <data>158</data>
+                                <data>81</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                            <row>
+                                <data>wdata_path_adj</data>
+                                <data>5</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                            </row>
+                        </row>
+                        <row>
+                            <data>i_dqs_group[2].u_ddrphy_data_slice</data>
+                            <data>333</data>
+                            <data>262</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>1</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>11</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <row>
+                                <data>data_slice_dqs_gate_cal</data>
+                                <data>83</data>
+                                <data>61</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <data>0</data>
+                                <row>
+                                    <data>dqs_gate_coarse_cal</data>
+                                    <data>34</data>
                                     <data>26</data>
                                     <data>0</data>
                                     <data>0</data>
@@ -7408,8 +7624,8 @@
                             </row>
                             <row>
                                 <data>dqsi_rdel_cal</data>
-                                <data>168</data>
-                                <data>81</data>
+                                <data>98</data>
+                                <data>59</data>
                                 <data>0</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7462,9 +7678,9 @@
                             </row>
                         </row>
                         <row>
-                            <data>i_dqs_group[2].u_ddrphy_data_slice</data>
-                            <data>333</data>
-                            <data>262</data>
+                            <data>i_dqs_group[3].u_ddrphy_data_slice</data>
+                            <data>389</data>
+                            <data>284</data>
                             <data>0</data>
                             <data>0</data>
                             <data>0</data>
@@ -7624,223 +7840,7 @@
                             </row>
                             <row>
                                 <data>dqsi_rdel_cal</data>
-                                <data>100</data>
-                                <data>59</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                            <row>
-                                <data>wdata_path_adj</data>
-                                <data>5</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                        </row>
-                        <row>
-                            <data>i_dqs_group[3].u_ddrphy_data_slice</data>
-                            <data>387</data>
-                            <data>284</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>1</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>11</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <row>
-                                <data>data_slice_dqs_gate_cal</data>
-                                <data>82</data>
-                                <data>61</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <row>
-                                    <data>dqs_gate_coarse_cal</data>
-                                    <data>34</data>
-                                    <data>26</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                </row>
-                                <row>
-                                    <data>gatecal</data>
-                                    <data>48</data>
-                                    <data>35</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                    <data>0</data>
-                                </row>
-                            </row>
-                            <row>
-                                <data>data_slice_wrlvl</data>
-                                <data>105</data>
-                                <data>68</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                            <row>
-                                <data>dqs_rddata_align</data>
-                                <data>44</data>
-                                <data>74</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                                <data>0</data>
-                            </row>
-                            <row>
-                                <data>dqsi_rdel_cal</data>
-                                <data>151</data>
+                                <data>156</data>
                                 <data>81</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -7977,8 +7977,8 @@
                     </row>
                     <row>
                         <data>ddrphy_training_ctrl</data>
-                        <data>5</data>
-                        <data>8</data>
+                        <data>4</data>
+                        <data>7</data>
                         <data>0</data>
                         <data>0</data>
                         <data>0</data>
@@ -8005,7 +8005,7 @@
                 </row>
                 <row>
                     <data>u_ipsxb_ddrc_top</data>
-                    <data>1671</data>
+                    <data>1672</data>
                     <data>1637</data>
                     <data>72</data>
                     <data>0</data>
@@ -8085,7 +8085,7 @@
                     </row>
                     <row>
                         <data>mcdq_dcd_top</data>
-                        <data>171</data>
+                        <data>175</data>
                         <data>143</data>
                         <data>0</data>
                         <data>0</data>
@@ -8165,7 +8165,7 @@
                         </row>
                         <row>
                             <data>mcdq_dcd_sm</data>
-                            <data>48</data>
+                            <data>52</data>
                             <data>69</data>
                             <data>0</data>
                             <data>0</data>
@@ -8193,7 +8193,7 @@
                     </row>
                     <row>
                         <data>mcdq_dcp_top</data>
-                        <data>813</data>
+                        <data>810</data>
                         <data>577</data>
                         <data>70</data>
                         <data>0</data>
@@ -8219,7 +8219,7 @@
                         <data>0</data>
                         <row>
                             <data>mcdq_dcp_back_ctrl</data>
-                            <data>539</data>
+                            <data>536</data>
                             <data>388</data>
                             <data>0</data>
                             <data>0</data>
@@ -8677,7 +8677,7 @@
                             </row>
                             <row>
                                 <data>TRDA2ACT_LOOP[0].trda2act_timing</data>
-                                <data>8</data>
+                                <data>7</data>
                                 <data>5</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9109,7 +9109,7 @@
                             </row>
                             <row>
                                 <data>mcdq_timing_rd_pass</data>
-                                <data>10</data>
+                                <data>11</data>
                                 <data>7</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9136,7 +9136,7 @@
                             </row>
                             <row>
                                 <data>tfaw_timing</data>
-                                <data>26</data>
+                                <data>28</data>
                                 <data>18</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9244,7 +9244,7 @@
                             </row>
                             <row>
                                 <data>timing_act_pass</data>
-                                <data>26</data>
+                                <data>27</data>
                                 <data>8</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9325,7 +9325,7 @@
                             </row>
                             <row>
                                 <data>timing_wr_pass</data>
-                                <data>10</data>
+                                <data>8</data>
                                 <data>5</data>
                                 <data>0</data>
                                 <data>0</data>
@@ -9704,7 +9704,7 @@
                         </row>
                         <row>
                             <data>u_user_cmd_fifo</data>
-                            <data>41</data>
+                            <data>42</data>
                             <data>98</data>
                             <data>0</data>
                             <data>0</data>
@@ -9976,6 +9976,87 @@
                 </row>
             </row>
             <row>
+                <data>u_depth_calc_final</data>
+                <data>127</data>
+                <data>135</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <row>
+                    <data>u_depth_div</data>
+                    <data>98</data>
+                    <data>114</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+            </row>
+            <row>
+                <data>u_key2</data>
+                <data>42</data>
+                <data>35</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+            </row>
+            <row>
                 <data>u_pll</data>
                 <data>0</data>
                 <data>0</data>
@@ -10002,6 +10083,330 @@
                 <data>0</data>
                 <data>0</data>
             </row>
+            <row>
+                <data>u_track_blue_L</data>
+                <data>316</data>
+                <data>298</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <row>
+                    <data>u_div_x</data>
+                    <data>110</data>
+                    <data>104</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+                <row>
+                    <data>u_div_y</data>
+                    <data>97</data>
+                    <data>74</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+            </row>
+            <row>
+                <data>u_track_blue_R</data>
+                <data>184</data>
+                <data>180</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <row>
+                    <data>u_div_x</data>
+                    <data>108</data>
+                    <data>103</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+                <row>
+                    <data>u_div_y</data>
+                    <data>1</data>
+                    <data>1</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+            </row>
+            <row>
+                <data>u_track_red_L</data>
+                <data>316</data>
+                <data>297</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <row>
+                    <data>u_div_x</data>
+                    <data>109</data>
+                    <data>104</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+                <row>
+                    <data>u_div_y</data>
+                    <data>97</data>
+                    <data>74</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+            </row>
+            <row>
+                <data>u_track_red_R</data>
+                <data>185</data>
+                <data>179</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <data>0</data>
+                <row>
+                    <data>u_div_x</data>
+                    <data>109</data>
+                    <data>104</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+                <row>
+                    <data>u_div_y</data>
+                    <data>10</data>
+                    <data>10</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+            </row>
         </row>
     </table>
     <table id="pnr_runtime" title="Place &amp; Route Runtime &amp; Memory" column_number="7">
@@ -10015,10 +10420,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:42s</data>
-            <data>0h:0m:50s</data>
-            <data>0h:0m:50s</data>
-            <data>1,273</data>
+            <data>0h:0m:39s</data>
+            <data>0h:0m:48s</data>
+            <data>0h:0m:46s</data>
+            <data>1,386</data>
             <data>WINDOWS 10 x86_64</data>
             <data>Unknown</data>
             <data>31</data>
@@ -10096,28 +10501,28 @@
             <data message="4">Process macros using &quot;Greedy&quot;.</data>
         </row>
         <row>
+            <data message="4">Design net nt_cmos2_pclk is routed by general path.</data>
+        </row>
+        <row>
+            <data message="6">Route-2036: The clock path from cmos2_pclk_ibuf/opit_1:OUT to clkbufg_2/gopclkbufg:CLK is routed by SRB.</data>
+        </row>
+        <row>
             <data message="4">Design net coms1_reg_config/clock_20k is routed by general path.</data>
         </row>
         <row>
             <data message="6">Route-2036: The clock path from coms1_reg_config/clock_20k/opit_0_inv_L5Q:Q to coms1_reg_config/config_step_reg[2]/opit_0_inv:CLK is routed by SRB.</data>
         </row>
         <row>
-            <data message="4">Design net nt_cmos2_pclk is routed by general path.</data>
-        </row>
-        <row>
-            <data message="6">Route-2036: The clock path from cmos2_pclk_ibuf/opit_1:OUT to clkbufg_5/gopclkbufg:CLK is routed by SRB.</data>
-        </row>
-        <row>
             <data message="4">Design net pclk_in_test is routed by general path.</data>
         </row>
         <row>
-            <data message="6">Route-2036: The clock path from N53/gateop:Z to fram_buf/wr_buf/ddr_rstn_2d/opit_0:CLK is routed by SRB.</data>
+            <data message="6">Route-2036: The clock path from N58/gateop:Z to fram_buf/wr_buf/ddr_rstn_2d/opit_0:CLK is routed by SRB.</data>
         </row>
         <row>
             <data message="4">Design net nt_sys_clk is routed by general path.</data>
         </row>
         <row>
-            <data message="6">Route-2036: The clock path from sys_clk_ibuf/opit_1:OUT to key_cnt[0]/opit_0_L5Q:CLK is routed by SRB.</data>
+            <data message="6">Route-2036: The clock path from sys_clk_ibuf/opit_1:OUT to disp_blue[2]/opit_0_A2Q21:CLK is routed by SRB.</data>
         </row>
     </table>
     <general_container id="pnr_settings">
@@ -10403,7 +10808,7 @@
                     <data>clkbufg_0/gopclkbufg</data>
                     <data>USCM_84_114</data>
                     <data>ntclkbufg_0</data>
-                    <data>4429</data>
+                    <data>4427</data>
                     <data>0</data>
                     <data>u_DDR3_50H/I_GTP_CLKDIV/gopclkdiv</data>
                     <data>CLKDIV</data>
@@ -10413,6 +10818,26 @@
                     <data>clkbufg_1/gopclkbufg</data>
                     <data>USCM_84_108</data>
                     <data>ntclkbufg_1</data>
+                    <data>524</data>
+                    <data>0</data>
+                    <data>cmos1_pclk_ibuf/opit_1</data>
+                    <data>INCK</data>
+                    <data>IOL_171_6</data>
+                </row>
+                <row>
+                    <data>clkbufg_2/gopclkbufg</data>
+                    <data>USCM_84_117</data>
+                    <data>ntclkbufg_2</data>
+                    <data>331</data>
+                    <data>0</data>
+                    <data>cmos2_pclk_ibuf/opit_1</data>
+                    <data>OUT</data>
+                    <data>IOL_39_6</data>
+                </row>
+                <row>
+                    <data>clkbufg_3/gopclkbufg</data>
+                    <data>USCM_84_109</data>
+                    <data>ntclkbufg_3</data>
                     <data>124</data>
                     <data>0</data>
                     <data>u_pll/u_pll_e3/goppll</data>
@@ -10420,29 +10845,19 @@
                     <data>PLL_158_55</data>
                 </row>
                 <row>
-                    <data>clkbufg_2/gopclkbufg</data>
-                    <data>USCM_84_109</data>
-                    <data>ntclkbufg_2</data>
-                    <data>91</data>
+                    <data>clkbufg_4/gopclkbufg</data>
+                    <data>USCM_84_110</data>
+                    <data>ntclkbufg_4</data>
+                    <data>105</data>
                     <data>0</data>
                     <data>u_pll/u_pll_e3/goppll</data>
                     <data>CLKOUT0</data>
                     <data>PLL_158_55</data>
                 </row>
                 <row>
-                    <data>clkbufg_3/gopclkbufg</data>
-                    <data>USCM_84_116</data>
-                    <data>ntclkbufg_3</data>
-                    <data>51</data>
-                    <data>0</data>
-                    <data>cmos2_8_16bit/u_GTP_IOCLKDIV/gopclkdiv</data>
-                    <data>CLKDIV</data>
-                    <data>IOCKDIV_326_323</data>
-                </row>
-                <row>
-                    <data>clkbufg_4/gopclkbufg</data>
+                    <data>clkbufg_5/gopclkbufg</data>
                     <data>USCM_84_115</data>
-                    <data>ntclkbufg_4</data>
+                    <data>ntclkbufg_5</data>
                     <data>51</data>
                     <data>0</data>
                     <data>cmos1_8_16bit/u_GTP_IOCLKDIV/gopclkdiv</data>
@@ -10450,24 +10865,14 @@
                     <data>IOCKDIV_86_21</data>
                 </row>
                 <row>
-                    <data>clkbufg_5/gopclkbufg</data>
-                    <data>USCM_84_117</data>
-                    <data>ntclkbufg_5</data>
-                    <data>41</data>
-                    <data>0</data>
-                    <data>cmos2_pclk_ibuf/opit_1</data>
-                    <data>OUT</data>
-                    <data>IOL_39_6</data>
-                </row>
-                <row>
                     <data>clkbufg_6/gopclkbufg</data>
-                    <data>USCM_84_111</data>
+                    <data>USCM_84_116</data>
                     <data>ntclkbufg_6</data>
-                    <data>41</data>
+                    <data>51</data>
                     <data>0</data>
-                    <data>cmos1_pclk_ibuf/opit_1</data>
-                    <data>INCK</data>
-                    <data>IOL_171_6</data>
+                    <data>cmos2_8_16bit/u_GTP_IOCLKDIV/gopclkdiv</data>
+                    <data>CLKDIV</data>
+                    <data>IOCKDIV_326_323</data>
                 </row>
                 <row>
                     <data>clkbufg_7/gopclkbufg</data>
@@ -10481,7 +10886,7 @@
                 </row>
                 <row>
                     <data>u_DDR3_50H/u_clkbufg/gopclkbufg</data>
-                    <data>USCM_84_110</data>
+                    <data>USCM_84_111</data>
                     <data>u_DDR3_50H/pll_clkin</data>
                     <data>68</data>
                     <data>0</data>
@@ -10535,16 +10940,16 @@
                     <data> - </data>
                     <data>u_DDR3_50H/u_clkbufg/gopclkbufg</data>
                     <data>CLKOUT</data>
-                    <data>USCM_84_110</data>
+                    <data>USCM_84_111</data>
                 </row>
                 <row>
                     <data>u_DDR3_50H/u_ipsxb_ddrphy_pll_0/u_pll_e3/goppll</data>
                     <data>PLL_158_199</data>
                     <data>CLKIN2</data>
-                    <data>ntR1321</data>
+                    <data>ntR1722</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_319</data>
+                    <data>GND_79</data>
                     <data>Z</data>
                     <data>HARD0N1_156_197</data>
                 </row>
@@ -10568,16 +10973,16 @@
                     <data> - </data>
                     <data>u_DDR3_50H/u_clkbufg/gopclkbufg</data>
                     <data>CLKOUT</data>
-                    <data>USCM_84_110</data>
+                    <data>USCM_84_111</data>
                 </row>
                 <row>
                     <data>u_DDR3_50H/u_ipsxb_ddrphy_pll_1/u_pll_e3/goppll</data>
                     <data>PLL_158_179</data>
                     <data>CLKIN2</data>
-                    <data>ntR1325</data>
+                    <data>ntR1726</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_384</data>
+                    <data>GND_464</data>
                     <data>Z</data>
                     <data>HARD0N1_156_181</data>
                 </row>
@@ -10596,7 +11001,7 @@
                     <data>u_pll/u_pll_e3/goppll</data>
                     <data>PLL_158_55</data>
                     <data>CLKIN1</data>
-                    <data>_N18</data>
+                    <data>_N28</data>
                     <data> - </data>
                     <data> - </data>
                     <data>sys_clk_ibuf/opit_1</data>
@@ -10607,10 +11012,10 @@
                     <data>u_pll/u_pll_e3/goppll</data>
                     <data>PLL_158_55</data>
                     <data>CLKIN2</data>
-                    <data>ntR1329</data>
+                    <data>ntR1735</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_385</data>
+                    <data>GND_465</data>
                     <data>Z</data>
                     <data>HARD0N1_156_57</data>
                 </row>
@@ -10619,7 +11024,7 @@
                     <data>PLL_158_199</data>
                     <data>CLKOUT0_WL</data>
                     <data>clkout0_wl_0</data>
-                    <data>4430</data>
+                    <data>4428</data>
                     <data>0</data>
                     <data> ... </data>
                     <data> ... </data>
@@ -10652,7 +11057,7 @@
                     <data>PLL_158_55</data>
                     <data>CLKOUT0</data>
                     <data>nt_pix_clk</data>
-                    <data>91</data>
+                    <data>105</data>
                     <data>1</data>
                     <data> ... </data>
                     <data> ... </data>

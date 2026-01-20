@@ -273,6 +273,22 @@ always @(posedge sys_clk) begin
     end
 end
 
+// Key2: A.2 模式切换 (需要消抖模块)
+    wire key2_flag;
+    reg  mode_a2_en; // 0: 普通显示, 1: 深度计算模式
+    
+    // 请确保你有 key_debounce.v 文件
+    key_debounce u_key2 (
+        .sys_clk(sys_clk), .sys_rst_n(rstn_out), .key_in(sys_key_mode), 
+        .key_flag(key2_flag), .key_value()
+    );
+
+    always @(posedge sys_clk) begin
+        if (!rstn_out) mode_a2_en <= 1'b0;
+        else if (key2_flag) mode_a2_en <= ~mode_a2_en;
+    end
+
+
 //==============================================================================
 //  2. 修改：视频源选择逻辑 (二选一 MUX)
 //==============================================================================
@@ -339,14 +355,6 @@ assign i_rgb565     = (video_sel == 1'b0) ? cmos1_data_formatted : cmos2_data_fo
         .axi_rid        (  axi_rid              ) // input[3:0]         
     );
 
-     always@(posedge pix_clk) begin
-        r_out<={o_rgb565[15:11],3'b0   };
-        g_out<={o_rgb565[10:5],2'b0    };
-        b_out<={o_rgb565[4:0],3'b0     }; 
-        vs_out<=vs_o;
-        hs_out<=hs_o;
-        de_out<=de_o;
-     end
 /////////////////////////////////////////////////////////////////////////////////////
 //产生visa时序 
      sync_vg sync_vg(                            
@@ -431,7 +439,7 @@ assign i_rgb565     = (video_sel == 1'b0) ? cmos1_data_formatted : cmos2_data_fo
              .rd_fake_stop              (1'b0               ) // input
        );
 //----------------------------------------------------------------------
-// 修复点 1：补全心跳信号逻辑
+// 补全心跳信号逻辑
 //----------------------------------------------------------------------
      always@(posedge core_clk) begin
         if (!ddr_init_done)
@@ -449,116 +457,169 @@ assign i_rgb565     = (video_sel == 1'b0) ? cmos1_data_formatted : cmos2_data_fo
             heart_beat_led <= ~heart_beat_led; // 补上了这行翻转逻辑
      end
 
-//----------------------------------------------------------------------
-// 修复点 2：颜色追踪模块的正确例化
-//----------------------------------------------------------------------
-wire [10:0] center_x_L, center_x_R;
-wire        det_L, det_R;
-reg  [10:0] disparity;
-reg  [15:0] distance_color;
-
-// 左摄像头追踪
-color_centroid_tracker u_track_L (
-    .clk           (sys_clk),          
-    .rst_n         (rstn_out),         // 修改：使用内部产生的复位信号 rstn_out
-    .vsync         (cmos1_vsync_d0),   // 修改：使用同步后的 CMOS1 场同步
-    .href          (cmos1_href_d0),    // 修改：使用同步后的 CMOS1 行有效
-    .pixel_data    (cmos1_d_16bit),    // 修改：必须连接 16位 数据！不是 cmos1_data
+//==============================================================================
+// 5. Task A.2 核心算法：多色竞争与深度计算
+//==============================================================================
     
-    // 阈值设置
-    .r_min         (5'd20), 
-    .g_max         (6'd10), 
-    .b_max         (5'd10), 
+    // --- A. 定义追踪信号 ---
+    wire [10:0] red_x_L, red_y_L, red_x_R;
+    wire        red_det_L, red_det_R;
+    wire [10:0] blue_x_L, blue_y_L, blue_x_R;
+    wire        blue_det_L, blue_det_R;
+
+    // --- B. 实例化追踪器 (并行运行) ---
+    // !!! 关键修复：时钟必须使用对应的 cmos_pclk，否则无法采集数据 !!!
     
-    .obj_center_x  (center_x_L), 
-    .obj_detected  (det_L)
-);
+    // 1. 红色物体追踪 (R高, G低, B低)
+    color_centroid_tracker u_track_red_L (
+        .clk(cmos1_pclk), .rst_n(rstn_out), // <--- FIX: 使用 cmos1_pclk
+        .vsync(cmos1_vsync_d0), .href(cmos1_href_d0), .pixel_data(cmos1_d_16bit),
+        .r_min(5'd20), .r_max(5'd31), .g_min(6'd0), .g_max(6'd10), .b_min(5'd0), .b_max(5'd10), 
+        .obj_center_x(red_x_L), .obj_center_y(red_y_L), .obj_detected(red_det_L)
+    );
+    color_centroid_tracker u_track_red_R (
+        .clk(cmos2_pclk), .rst_n(rstn_out), // <--- FIX: 使用 cmos2_pclk
+        .vsync(cmos2_vsync_d0), .href(cmos2_href_d0), .pixel_data(cmos2_d_16bit),
+        .r_min(5'd20), .r_max(5'd31), .g_min(6'd0), .g_max(6'd10), .b_min(5'd0), .b_max(5'd10), 
+        .obj_center_x(red_x_R), .obj_center_y(), .obj_detected(red_det_R) // 右眼Y坐标忽略
+    );
 
-// 右摄像头追踪
-color_centroid_tracker u_track_R (
-    .clk           (sys_clk), 
-    .rst_n         (rstn_out),         // 修改：同上
-    .vsync         (cmos2_vsync_d0),   // 修改：使用 CMOS2 信号
-    .href          (cmos2_href_d0),    // 修改：使用 CMOS2 信号
-    .pixel_data    (cmos2_d_16bit),    // 修改：连接 16位 数据
-    
-    // 阈值设置
-    .r_min         (5'd20), 
-    .g_max         (6'd10), 
-    .b_max         (5'd10), 
-    
-    .obj_center_x  (center_x_R), 
-    .obj_detected  (det_R)
-);
+    // 2. 蓝色物体追踪 (R低, G低, B高)
+    color_centroid_tracker u_track_blue_L (
+        .clk(cmos1_pclk), .rst_n(rstn_out), // <--- FIX: 使用 cmos1_pclk
+        .vsync(cmos1_vsync_d0), .href(cmos1_href_d0), .pixel_data(cmos1_d_16bit),
+        .r_min(5'd0), .r_max(5'd10), .g_min(6'd0), .g_max(6'd15), .b_min(5'd20), .b_max(5'd31), 
+        .obj_center_x(blue_x_L), .obj_center_y(blue_y_L), .obj_detected(blue_det_L)
+    );
+    color_centroid_tracker u_track_blue_R (
+        .clk(cmos2_pclk), .rst_n(rstn_out), // <--- FIX: 使用 cmos2_pclk
+        .vsync(cmos2_vsync_d0), .href(cmos2_href_d0), .pixel_data(cmos2_d_16bit),
+        .r_min(5'd0), .r_max(5'd10), .g_min(6'd0), .g_max(6'd15), .b_min(5'd20), .b_max(5'd31), 
+        .obj_center_x(blue_x_R), .obj_center_y(), .obj_detected(blue_det_R) // 右眼Y坐标忽略
+    );
 
-// ==========================================================
-// 进阶：物理深度计算逻辑 (Z = K / d)
-// ==========================================================
+    // --- C. 视差计算与仲裁 (Winner-Takes-All) ---
+    reg [10:0] disp_red, disp_blue;
+    reg [10:0] final_target_x, final_target_y;
+    reg [10:0] final_target_disp;
+    reg        final_target_valid;
 
-// 1. 定义变量
-reg  [10:0]  disparity1;       // 视差 (像素差)
-wire [31:0]  real_depth_mm;   // 算出来的真实深度 (毫米)
-reg          depth_div_start; // 开始计算深度的信号
-wire         depth_div_done;  // 深度计算完成标志
-
-// 定义测距常数 K = B * f
-// 假设基线6cm，焦距约700像素，结果单位mm，K取 15540
-// 您可以根据实测结果调整这个值：值越大，算出的距离越远
-parameter DEPTH_CONST = 32'd15540; 
-
-// 2. 例化除法器 (用于计算 Z = K / d)
-// 注意：被除数是常数，除数是视差
-div_unsigned u_depth_calculator (
-    .clk      (sys_clk),
-    .rst_n    (rstn_out),
-    .start    (depth_div_start),
-    .dividend (DEPTH_CONST),     // 被除数：常数 K
-    .divisor  ({9'd0, disparity1}), // 除数：视差 d (补齐位数)
-    .quotient (real_depth_mm),   // 结果：深度 Z
-    .done     (depth_div_done)
-);
-
-// 3. 计算控制逻辑
-always @(posedge cmos1_vsync_d0) begin
-    // 第一步：先算视差 d = XL - XR
-    if (det_L && det_R) begin
-        if (center_x_L > center_x_R)
-            disparity1 <= center_x_L - center_x_R;
-        else
-            disparity1 <= 11'd1; // 防止除以0，给个最小值
-    end else begin
-        disparity1 <= 11'd0;     // 未检测到物体
+    // 1. 边缘检测：将 CMOS1 VSYNC 同步到 sys_clk 域并检测上升沿
+    reg vsync_r1, vsync_r2;
+    always @(posedge sys_clk) begin
+        vsync_r1 <= cmos1_vsync_d0;
+        vsync_r2 <= vsync_r1;
     end
-end
+    wire vsync_pos = vsync_r1 && !vsync_r2; // VSYNC 上升沿脉冲
 
-// 第二步：触发除法 (在计算完视差后)
-// 我们利用 sys_clk 来检测视差变化并启动除法
-reg [10:0] disparity_d;
-always @(posedge sys_clk) begin
-    disparity_d <= disparity1;
-    depth_div_start <= 0; // 默认拉低
+    // 2. 计算视差 (使用统一的 sys_clk，只有在 VSYNC 到来时才更新)
+    always @(posedge sys_clk) begin
+        if (vsync_pos) begin
+            if (red_det_L && red_det_R && (red_x_L > red_x_R)) disp_red <= red_x_L - red_x_R;
+            else disp_red <= 0;
 
-    // 当视差发生变化，且不为0时，启动除法计算深度
-    if (disparity1 != disparity_d && disparity1 > 0) begin
-        depth_div_start <= 1;
+            if (blue_det_L && blue_det_R && (blue_x_L > blue_x_R)) disp_blue <= blue_x_L - blue_x_R;
+            else disp_blue <= 0;
+        end
     end
-end
 
-// 4. 使用真实的深度值来驱动颜色 (颜色映射 2.0)
-// 现在的阈值是真实的毫米数了！
-always @(posedge sys_clk) begin
-    if (disparity1 == 0) begin
-        distance_color <= 16'h0000; 
-    end 
-    else if (depth_div_done) begin
-        // 根据新的光学参数调整阈值
-        if (real_depth_mm < 32'd300)       // < 30cm (近) -> 红
-            distance_color <= 16'hF800;    
-        else if (real_depth_mm < 32'd800)  // < 80cm (中) -> 绿
-            distance_color <= 16'h07E0;    
-        else                               // > 80cm (远) -> 蓝
-            distance_color <= 16'h001F;    
+    // 3. 仲裁逻辑：找出视差最大的（最近的）
+    // 同样在 sys_clk 下运行，保证数据安全
+    always @(posedge sys_clk) begin
+        final_target_valid <= 0;
+        final_target_disp  <= 0;
+        
+        if (disp_red > 0 && disp_blue > 0) begin
+            final_target_valid <= 1;
+            if (disp_red >= disp_blue) begin // 红色更近
+                final_target_x <= red_x_L; final_target_y <= red_y_L; final_target_disp <= disp_red;
+            end else begin                   // 蓝色更近
+                final_target_x <= blue_x_L; final_target_y <= blue_y_L; final_target_disp <= disp_blue;
+            end
+        end 
+        else if (disp_red > 0) begin // 只有红色
+            final_target_valid <= 1;
+            final_target_x <= red_x_L; final_target_y <= red_y_L; final_target_disp <= disp_red;
+        end
+        else if (disp_blue > 0) begin // 只有蓝色
+            final_target_valid <= 1;
+            final_target_x <= blue_x_L; final_target_y <= blue_y_L; final_target_disp <= disp_blue;
+        end
     end
-end
+
+    // --- D. 深度与颜色转换 ---
+    wire [15:0] w_depth_mm;
+    wire [15:0] w_depth_color;
+    wire [6:0]  w_dist_bar_len;
+
+    // 使用简化版深度计算 (直接输入仲裁后的视差)
+    // 假设你有 depth_calculate_simple 或 depth_calculate 模块
+    depth_calculate_simple u_depth_calc_final (
+        .sys_clk(sys_clk), .rst_n(rstn_out),
+        .disparity(final_target_disp),
+        .depth_mm(w_depth_mm),
+        .depth_color(w_depth_color),
+        .dist_bar_len(w_dist_bar_len)
+    );
+
+//==============================================================================
+// 7. HDMI 输出处理 (画框与叠加逻辑)
+//==============================================================================
+
+    // A. 重建 LCD 坐标 (必须在 pix_clk 域)
+    reg [11:0] lcd_x, lcd_y;
+    always @(posedge pix_clk) begin
+        if (!rstn_out) begin lcd_x <= 0; lcd_y <= 0; end
+        else begin
+            if (de_o) lcd_x <= lcd_x + 1; else lcd_x <= 0;
+            if (vs_o) lcd_y <= 0; else if (de_o && lcd_x == 1279) lcd_y <= lcd_y + 1;
+        end
+    end
+
+    // B. 定义画框区域
+    parameter BOX_W = 12'd100;
+    parameter BOX_H = 12'd100;
+    parameter BAR_H = 12'd10;
+
+    wire [11:0] tx = {1'b0, final_target_x}; // 目标 X
+    wire [11:0] ty = {1'b0, final_target_y}; // 目标 Y
+
+    // 计算距离
+    wire [11:0] dx = (lcd_x > tx) ? (lcd_x - tx) : (tx - lcd_x);
+    wire [11:0] dy = (lcd_y > ty) ? (lcd_y - ty) : (ty - lcd_y);
+
+    // 边框判定
+    wire is_box = (dx < (BOX_W >> 1)) && (dy < (BOX_H >> 1)) && ((dx > (BOX_W >> 1) - 3) || (dy > (BOX_H >> 1) - 3));
+    
+    // 能量条判定
+    wire [11:0] bar_len = {5'd0, w_dist_bar_len}; // 0~100
+    wire is_bar = (lcd_y < (ty - (BOX_H >> 1) - 5)) && 
+                  (lcd_y > (ty - (BOX_H >> 1) - 5 - BAR_H)) &&
+                  (dx < (BOX_W >> 1)) && (dx < bar_len);
+
+    // C. 像素混合输出
+    reg [15:0] final_pixel;
+    
+    always @(*) begin
+        // 只有在 A.2 模式开启 且 有有效目标时才叠加
+        if (mode_a2_en && final_target_valid) begin
+            if (is_bar)      final_pixel = w_depth_color; // 距离条
+            else if (is_box) final_pixel = w_depth_color; // 边框
+            else             final_pixel = o_rgb565;      // 原图
+        end else begin
+            final_pixel = o_rgb565;
+        end
+    end
+
+    // D. 最终输出寄存
+    always@(posedge pix_clk) begin
+        r_out <= {final_pixel[15:11], 3'b0};
+        g_out <= {final_pixel[10:5],  2'b0};
+        b_out <= {final_pixel[4:0],   3'b0}; 
+        vs_out <= vs_o;
+        hs_out <= hs_o;
+        de_out <= de_o;
+    end
+
 
 endmodule
